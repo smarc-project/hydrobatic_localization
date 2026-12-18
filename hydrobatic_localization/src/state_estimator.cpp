@@ -138,7 +138,7 @@ StateEstimator::StateEstimator()
 
   // Publishers
   pose_pub_ = this->create_publisher<nav_msgs::msg::Odometry>(
-      dead_reckoning_msgs::msg::Topics::DR_ODOM_TOPIC, 10);
+      sam_dr_msgs::msg::Topics::DR_ODOM_TOPIC, 10);
       
   utm_publisher_ = this->create_publisher<std_msgs::msg::String>(
       sam_msgs::msg::Topics::UTM_ZONE_BAND, 10);

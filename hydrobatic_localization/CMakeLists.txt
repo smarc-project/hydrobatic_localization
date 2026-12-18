@@ -17,7 +17,7 @@ find_package(std_msgs REQUIRED)
 find_package(nav_msgs REQUIRED)
 find_package(sam_msgs REQUIRED)
 find_package(smarc_msgs REQUIRED)
-find_package(dead_reckoning_msgs REQUIRED)
+find_package(sam_dr_msgs REQUIRED)
 find_package (Eigen3 3.3 REQUIRED NO_MODULE)
 find_package(tf2 REQUIRED)
 find_package(tf2_ros REQUIRED)
@@ -48,7 +48,7 @@ add_executable(state_estimator src/state_estimator.cpp src/gtsam_graph.cpp src/B
 ament_target_dependencies(state_estimator
   rclcpp
   sensor_msgs
-  dead_reckoning_msgs
+  sam_dr_msgs
   std_msgs
   nav_msgs
   sam_msgs
@@ -76,7 +76,7 @@ ament_target_dependencies(motion_model
   rclcpp
   sensor_msgs
   piml_msgs
-  dead_reckoning_msgs
+  sam_dr_msgs
   std_msgs
   nav_msgs
   sam_msgs
